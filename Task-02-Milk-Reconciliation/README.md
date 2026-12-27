@@ -1,35 +1,35 @@
-# Task 02 – Milk Collection Reconciliation Analysis
+# Data Analytics Internship Portfolio
 
-## Project Overview
-This project focuses on reconciling milk collection records reported by collection centres with the quantities received at the processing plant during November 2026.
+Welcome to my Data Analytics Internship Portfolio.
 
-## Objectives
-- Clean duplicate collection records.
-- Convert litres into kilograms.
-- Compare centre-reported and plant-received quantities.
-- Calculate percentage differences.
-- Identify data quality issues and exceptions.
-- Prepare reconciliation findings.
+This repository contains practical tasks and projects completed during my 45-day Data Analytics Internship.
 
-## Analysis Performed
-- Centre-wise reconciliation.
-- Duplicate record validation.
-- Exception analysis.
-- Shift-level matching.
-- Sensitivity analysis.
+## About This Portfolio
+The purpose of this repository is to document my hands-on learning, data cleaning, analysis and reporting work.
 
-## Key Finding
-After the estimated scale correction, the plant-received quantity was approximately 0.321% lower than the centre-reported quantity.
+## Skills & Tools
+- Microsoft Excel
+- Google Sheets
+- Data Cleaning
+- Data Analysis
+- Data Reconciliation
+- Git & GitHub
 
-## Deliverables
-- Reconciliation summary
-- Exception log
-- Shift matching analysis
-- Sensitivity analysis
-- Findings and recommendations
+## Internship Projects
 
-## Tools
-Microsoft Excel | Google Sheets
+### Task 02 – Milk Collection Reconciliation Analysis
+- Cleaned and checked duplicate records.
+- Compared milk collection centre data with plant receipts.
+- Calculated quantity differences and percentage variance.
+- Prepared exception logs and analysis summaries.
 
-*This project was completed as part of a Data Analytics internship task.*
+**Project Folder:** `Task-02-Milk-Reconciliation`
 
+## Learning Outcomes
+- Practical data handling
+- Data validation and cleaning
+- Analytical thinking
+- Reporting and documentation
+- GitHub project management
+
+More internship tasks and projects will be added as I progress through the internship.
