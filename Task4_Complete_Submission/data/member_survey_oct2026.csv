@@ -1,0 +1,517 @@
+resp_id,centre_code,herd_band,interview_date,interviewer,avg_evening_litres_oct,q1_usual_evening_wait,q2_biggest_problem,q3_would_use_fixed_slot,q4_possible_slots,q5_phone,q6_comment
+R0001,C03,1-2 animals,2026-10-09,FO-3,4.7,20-40 min,Trust in fat reading,2,,no phone,
+R0002,C05,3-5 animals,2026-10-11,FO-4,6.9,under 10 min,Trust in fat reading,2,,basic phone,
+R0003,C09,6+ animals,2026-10-10,FO-1,13.2,20-40 min,Rate per litre,1,,smartphone,Rate is less than what private collectors offer.
+R0004,C10,6+ animals,2026-10-15,FO-4,26.9,over 40 min,Waiting time at the centre,Disagree,,smartphone,
+R0005,C03,3-5 animals,2026-10-21,FO-1,12.9,under 10 min,Waiting time at the centre,Agree,A;B;C,smartphone,Rate is less than what private collectors offer.
+R0006,C05,3-5 animals,2026-10-16,FO-4,8.8,under 10 min,Rate per litre,1,,smartphone,
+R0007,C04,3-5 animals,2026-10-07,FO-4,9.7,under 10 min,Waiting time at the centre,2,,basic phone,
+R0008,C08,6+ animals,2026-10-13,FO-2,32.5,10-20 min,Waiting time at the centre,1,,smartphone,Small farmers should not wait behind the big tankers.
+R0009,C06,1-2 animals,2026-10-24,FO-3,3.4,over 40 min,Waiting time at the centre,4,A;B;C,basic phone,"I come after field work, so I can only come late."
+R0010,C03,1-2 animals,2026-10-14,FO-4,6.3,under 10 min,Waiting time at the centre,1,,basic phone,
+R0011,C10,6+ animals,2026-10-19,FO-1,17.0,20-40 min,Payment timing,3,B;C,smartphone,
+R0012,C02,1-2 animals,2026-10-06,FO-4,4.6,20-40 min,Other,5,B;C;D,basic phone,
+R0013,C06,1-2 animals,2026-10-07,FO-4,3.1,over 40 min,Waiting time at the centre,4,B;C,smartphone,
+R0014,C03,3-5 animals,2026-10-09,FO-1,10.1,20-40 min,Trust in fat reading,3,A,basic phone,
+R0015,C05,6+ animals,2026-10-21,FO-2,33.9,under 10 min,Trust in fat reading,5,A;B,smartphone,Rate is less than what private collectors offer.
+R0016,C07,3-5 animals,2026-10-20,FO-2,11.1,10-20 min,Rate per litre,3,A;B;C;D,basic phone,"Evening time is the problem, morning is fine."
+R0017,C05,6+ animals,2026-10-24,FO-4,25.9,under 10 min,Trust in fat reading,2,,smartphone,
+R0018,C06,1-2 animals,2026-10-23,FO-2,4.2,20-40 min,Waiting time at the centre,4,C;D;E,basic phone,"I wait more than half an hour every evening, milk gets warm."
+R0019,C01,3-5 animals,2026-10-06,FO-1,7.1,under 10 min,Rate per litre,5,C;E,shared phone,
+R0020,C09,1-2 animals,2026-10-19,FO-1,3.1,20-40 min,Waiting time at the centre,DK,,basic phone,
+R0021,C01,1-2 animals,2026-10-20,FO-4,6.8,under 10 min,Rate per litre,4,B;C;D;E,basic phone,
+R0022,C10,6+ animals,2026-10-06,FO-1,25.8,20-40 min,Waiting time at the centre,4,B,smartphone,
+R0023,C10,3-5 animals,2026-10-18,FO-2,13.7,under 10 min,Payment timing,DK,,basic phone,
+R0024,C03,6+ animals,2026-10-17,FO-3,33.1,under 10 min,Waiting time at the centre,2,,basic phone,
+R0025,C10,3-5 animals,2026-10-10,FO-3,10.3,under 10 min,Rate per litre,2,,basic phone,Women members find it hard to wait late in the evening.
+R0026,C03,6+ animals,2026-10-06,FO-1,34.3,20-40 min,Waiting time at the centre,1,,smartphone,Operator is polite and fast.
+R0027,C05,1-2 animals,2026-10-06,FO-4,5.7,10-20 min,Waiting time at the centre,4,A;B;C,basic phone,
+R0028,C10,1-2 animals,2026-10-05,FO-1,3.7,under 10 min,Waiting time at the centre,5,C;D;E,no phone,
+R0029,C07,6+ animals,2026-10-15,FO-3,21.7,under 10 min,Rate per litre,4,A;B;D,smartphone,"Light at the centre is not working, hard to see in the evening."
+R0030,C05,3-5 animals,2026-10-10,FO-3,6.3,under 10 min,Payment timing,1,,shared phone,"Mobile network is weak in our area, SMS may not reach."
+R0031,C01,1-2 animals,2026-10-14,FO-1,3.0,under 10 min,Waiting time at the centre,Strongly disagree,,basic phone,
+R0032,C09,6+ animals,2026-10-12,FO-4,19.0,under 10 min,Other,2,,smartphone,
+R0033,C04,3-5 animals,2026-10-07,FO-3,11.4,under 10 min,Rate per litre,4,C;E,smartphone,"Machine prints slowly at our centre, the operator writes by hand."
+R0034,C10,3-5 animals,2026-10-16,FO-1,13.7,20-40 min,Waiting time at the centre,3,B;D,basic phone,
+R0035,C01,1-2 animals,2026-10-23,FO-4,4.4,under 10 min,Other,DK,,basic phone,"Fixed time will not work for me, milking time changes."
+R0036,C06,3-5 animals,2026-10-22,FO-1,10.0,over 40 min,Waiting time at the centre,5,C;D;E,basic phone,
+R0037,C08,3-5 animals,2026-10-09,FO-3,6.0,under 10 min,Trust in fat reading,5,A;B;C;D;E,basic phone,"I come after field work, so I can only come late."
+R0038,C07,1-2 animals,2026-10-08,FO-4,3.4,under 10 min,Payment timing,4,D;E,no phone,
+R0039,C07,6+ animals,2026-10-15,FO-1,13.8,under 10 min,Trust in fat reading,5,B;C,basic phone,"I prefer coming early, before 5:30."
+R0040,C05,6+ animals,2026-10-09,FO-1,14.0,under 10 min,Waiting time at the centre,2,,shared phone,Token system is good but the machine is slow.
+R0041,C08,3-5 animals,2026-10-10,FO-3,9.2,10-20 min,Waiting time at the centre,DK,,smartphone,
+R0042,C07,3-5 animals,2026-10-20,FO-4,11.2,under 10 min,Rate per litre,Strongly agree,B;D;E,basic phone,
+R0043,C01,6+ animals,2026-10-21,FO-4,21.7,under 10 min,Rate per litre,5,A;B;C,smartphone,
+R0044,C08,3-5 animals,2026-10-11,FO-4,8.0,under 10 min,Trust in fat reading,2,,no phone,
+R0045,C01,1-2 animals,2026-10-05,FO-1,5.0,under 10 min,Payment timing,5,A;B;C,shared phone,"I wait more than half an hour every evening, milk gets warm."
+R0046,C08,1-2 animals,2026-10-19,FO-2,2.8,over 40 min,Payment timing,1,,basic phone,
+R0047,C08,6+ animals,2026-10-15,FO-1,27.1,20-40 min,Waiting time at the centre,2,,basic phone,"I wait more than half an hour every evening, milk gets warm."
+R0048,C08,3-5 animals,2026-10-23,FO-4,9.8,over 40 min,Rate per litre,2,,basic phone,"Machine prints slowly at our centre, the operator writes by hand."
+R0049,C01,1-2 animals,2026-10-06,FO-2,5.7,under 10 min,Payment timing,5,B;C;D,basic phone,
+R0050,C06,6+ animals,2026-10-24,FO-4,33.9,over 40 min,Waiting time at the centre,4,D,smartphone,Please send the payment SMS also.
+R0051,C01,3-5 animals,2026-10-11,FO-2,6.7,under 10 min,Payment timing,2,,smartphone,"Need a shed, we stand in the sun before 6."
+R0052,C01,6+ animals,2026-10-06,FO-2,24.2,under 10 min,Payment timing,2,,basic phone,
+R0053,C10,1-2 animals,2026-10-06,FO-4,5.7,over 40 min,Waiting time at the centre,DK,,no phone,Rate is less than what private collectors offer.
+R0054,C06,3-5 animals,2026-10-05,FO-2,6.5,under 10 min,Waiting time at the centre,1,,basic phone,Queue is fine on most days.
+R0055,C05,6+ animals,2026-10-21,FO-1,15.7,under 10 min,Waiting time at the centre,3,C;E,smartphone,"Give us a fixed time, we will come at that time."
+R0056,C03,3-5 animals,2026-10-24,FO-1,9.5,under 10 min,Other,5,B;C,shared phone,
+R0057,C08,6+ animals,2026-10-20,FO-3,31.7,over 40 min,Payment timing,5,C;D,smartphone,
+R0058,C03,3-5 animals,2026-10-07,FO-4,7.7,20-40 min,Waiting time at the centre,5,A;C,smartphone,Queue is fine on most days.
+R0059,C02,1-2 animals,2026-10-15,FO-4,3.3,under 10 min,Waiting time at the centre,5,A;B;C,basic phone,
+R0060,C01,6+ animals,2026-10-22,FO-3,26.7,under 10 min,Rate per litre,1,,smartphone,
+R0061,C10,1-2 animals,2026-10-21,FO-2,3.8,under 10 min,Payment timing,1,,basic phone,"Evening time is the problem, morning is fine."
+R0062,C08,3-5 animals,2026-10-08,FO-2,9.6,20-40 min,Payment timing,4,A;B;C;D,smartphone,"Machine prints slowly at our centre, the operator writes by hand."
+R0063,C03,1-2 animals,2026-10-17,FO-2,5.3,10-20 min,Waiting time at the centre,1,,shared phone,
+R0064,C05,3-5 animals,2026-10-18,FO-4,6.1,under 10 min,Trust in fat reading,2,,basic phone,
+R0065,C01,1-2 animals,2026-10-07,FO-4,6.1,under 10 min,Payment timing,5,B;C,smartphone,
+R0066,C01,6+ animals,2026-10-15,FO-1,34.9,under 10 min,Rate per litre,5,B;C;D,smartphone,
+R0067,C09,3-5 animals,2026-10-14,FO-4,12.0,over 40 min,Waiting time at the centre,3,C;D,basic phone,Fat reading for buffalo milk looks low these days.
+R0068,C01,6+ animals,2026-10-23,FO-3,32.2,under 10 min,Trust in fat reading,2,,smartphone,"Large cans take time, keep a separate line for big suppliers."
+R0069,C04,6+ animals,2026-10-06,FO-2,30.7,under 10 min,Payment timing,3,A;B,smartphone,
+R0070,C01,6+ animals,2026-10-12,FO-3,18.4,under 10 min,Waiting time at the centre,3,B,smartphone,"Fixed time will not work for me, milking time changes."
+R0071,C06,1-2 animals,2026-10-14,FO-1,5.2,under 10 min,Waiting time at the centre,1,,basic phone,
+R0072,C09,3-5 animals,2026-10-22,FO-3,12.9,20-40 min,Other,4,A,basic phone,
+R0073,C05,1-2 animals,2026-10-21,FO-3,5.6,under 10 min,Payment timing,1,,basic phone,"Mobile network is weak in our area, SMS may not reach."
+R0074,C07,6+ animals,2026-10-05,FO-4,18.5,under 10 min,Rate per litre,4,D,basic phone,
+R0075,C10,6+ animals,2026-10-13,FO-1,13.6,under 10 min,Waiting time at the centre,3,C,smartphone,
+R0076,C08,1-2 animals,2026-10-24,FO-2,4.5,20-40 min,Waiting time at the centre,3,A;B;C;D,shared phone,"Children bring the milk in the evening, they cannot wait long."
+R0077,C04,3-5 animals,2026-10-13,FO-2,14.2,under 10 min,Payment timing,DK,,basic phone,
+R0078,C03,1-2 animals,2026-10-14,FO-4,4.3,under 10 min,Trust in fat reading,4,C;D,basic phone,"Give us a fixed time, we will come at that time."
+R0079,C10,6+ animals,2026-10-16,FO-1,13.1,under 10 min,Waiting time at the centre,Strongly disagree,,smartphone,"I prefer coming early, before 5:30."
+R0080,C06,1-2 animals,2026-10-21,FO-4,6.1,under 10 min,Waiting time at the centre,3,D;E,shared phone,
+R0081,C02,1-2 animals,2026-10-07,FO-4,3.1,under 10 min,Waiting time at the centre,5,A;C;D;E,basic phone,
+R0082,C01,3-5 animals,2026-10-15,FO-2,6.7,under 10 min,Other,1,,basic phone,
+R0083,C09,1-2 animals,2026-10-19,FO-2,2.3,under 10 min,Payment timing,4,A;B;C,shared phone,"Mobile network is weak in our area, SMS may not reach."
+R0084,C02,3-5 animals,2026-10-20,FO-2,9.7,10-20 min,Waiting time at the centre,3,A;C;D,smartphone,
+R0085,C03,6+ animals,2026-10-15,FO-4,26.0,10-20 min,Rate per litre,2,,smartphone,
+R0086,C10,3-5 animals,2026-10-07,FO-2,7.4,under 10 min,Rate per litre,Strongly agree,B;C;D,no phone,
+R0087,C02,6+ animals,2026-10-20,FO-1,20.7,under 10 min,Trust in fat reading,2,,smartphone,"I wait more than half an hour every evening, milk gets warm."
+R0088,C08,1-2 animals,2026-10-19,FO-3,5.0,under 10 min,Other,Strongly agree,B;C;D,basic phone,
+R0089,C03,6+ animals,2026-10-24,FO-4,25.3,10-20 min,Waiting time at the centre,2,,smartphone,
+R0090,C01,3-5 animals,2026-10-15,FO-1,8.3,under 10 min,Payment timing,5,D;E,basic phone,
+R0091,C02,6+ animals,2026-10-05,FO-4,27.7,under 10 min,Waiting time at the centre,1,,smartphone,
+R0092,C05,1-2 animals,2026-10-13,FO-1,4.0,under 10 min,Waiting time at the centre,2,,no phone,
+R0093,C07,1-2 animals,2026-10-21,FO-2,5.8,under 10 min,Waiting time at the centre,5,B;C,basic phone,
+R0094,C05,6+ animals,2026-10-14,FO-3,13.5,10-20 min,Rate per litre,2,,smartphone,
+R0095,C08,3-5 animals,2026-10-12,FO-3,12.1,20-40 min,Waiting time at the centre,2,,basic phone,
+R0096,C06,3-5 animals,2026-10-14,FO-1,9.3,under 10 min,Other,3,C;D,smartphone,
+R0097,C10,6+ animals,2026-10-16,FO-2,31.4,20-40 min,Waiting time at the centre,2,,smartphone,"Evening time is the problem, morning is fine."
+R0098,C06,1-2 animals,2026-10-15,FO-2,4.7,under 10 min,Waiting time at the centre,4,A;B;C,basic phone,
+R0099,C04,1-2 animals,2026-10-14,FO-1,5.3,under 10 min,Rate per litre,4,B;C,basic phone,
+R0100,C01,6+ animals,2026-10-14,FO-4,27.6,under 10 min,Payment timing,4,B;C,basic phone,
+R0101,C03,1-2 animals,2026-10-21,FO-1,4.1,over 40 min,Waiting time at the centre,2,,basic phone,
+R0102,C10,3-5 animals,2026-10-09,FO-1,6.9,10-20 min,Payment timing,1,,basic phone,Evening line is very long after 6 pm.
+R0103,C06,1-2 animals,2026-10-17,FO-2,5.2,over 40 min,Waiting time at the centre,5,A,smartphone,
+R0104,C02,1-2 animals,2026-10-20,FO-3,4.5,10-20 min,Waiting time at the centre,Agree,C;D,basic phone,Token system is good but the machine is slow.
+R0105,C09,3-5 animals,2026-10-11,FO-4,13.6,under 10 min,Waiting time at the centre,5,A;C,basic phone,
+R0106,C08,6+ animals,2026-10-05,FO-4,26.4,over 40 min,Waiting time at the centre,1,,smartphone,
+R0107,C03,6+ animals,2026-10-22,FO-2,26.7,over 40 min,Rate per litre,4,B;C,basic phone,
+R0108,C03,1-2 animals,2026-10-20,FO-3,4.0,under 10 min,Waiting time at the centre,4,B;C;D;E,basic phone,
+R0109,C01,1-2 animals,2026-10-24,FO-1,4.0,under 10 min,Other,1,,smartphone,
+R0110,C06,6+ animals,2026-10-08,FO-2,23.6,under 10 min,Waiting time at the centre,4,C,smartphone,
+R0111,C04,6+ animals,2026-10-07,FO-1,23.3,under 10 min,Trust in fat reading,1,,basic phone,Evening line is very long after 6 pm.
+R0112,C03,3-5 animals,2026-10-24,FO-3,8.8,20-40 min,Other,2,,smartphone,
+R0113,C02,3-5 animals,2026-10-23,FO-4,9.5,20-40 min,Rate per litre,4,B;C;D,smartphone,"Children bring the milk in the evening, they cannot wait long."
+R0114,C05,1-2 animals,2026-10-23,FO-1,3.3,under 10 min,Trust in fat reading,DK,,shared phone,"Give us a fixed time, we will come at that time."
+R0115,C06,3-5 animals,2026-10-05,FO-1,13.3,10-20 min,Rate per litre,4,A;B;C;D,basic phone,"Fixed time will not work for me, milking time changes."
+R0116,C09,6+ animals,2026-10-05,FO-3,26.0,under 10 min,Trust in fat reading,2,,basic phone,
+R0117,C02,3-5 animals,2026-10-15,FO-3,8.7,under 10 min,Payment timing,5,A;C;D,smartphone,
+R0118,C04,1-2 animals,2026-10-24,FO-1,5.9,under 10 min,Payment timing,4,A;B;C,shared phone,"Line bahut lambi hai, please add one more machine."
+R0119,C01,6+ animals,2026-10-13,FO-3,24.9,under 10 min,Trust in fat reading,5,A,smartphone,"Line bahut lambi hai, please add one more machine."
+R0120,C02,1-2 animals,2026-10-09,FO-3,6.1,20-40 min,Rate per litre,4,A;B;C,basic phone,"Mobile network is weak in our area, SMS may not reach."
+R0121,C09,1-2 animals,2026-10-05,FO-2,3.8,20-40 min,Payment timing,1,,smartphone,
+R0122,C01,6+ animals,2026-10-20,FO-3,14.3,under 10 min,Payment timing,1,,basic phone,
+R0123,C03,6+ animals,2026-10-23,FO-3,36.7,over 40 min,Waiting time at the centre,5,C,smartphone,"Need a shed, we stand in the sun before 6."
+R0124,C05,1-2 animals,2026-10-14,FO-3,6.2,under 10 min,Waiting time at the centre,2,,smartphone,
+R0125,C07,6+ animals,2026-10-07,FO-4,19.0,under 10 min,Other,2,,basic phone,"Line bahut lambi hai, please add one more machine."
+R0126,C10,1-2 animals,2026-10-15,FO-1,4.6,10-20 min,Rate per litre,DK,,smartphone,No issue with waiting.
+R0127,C07,3-5 animals,2026-10-07,FO-4,10.8,under 10 min,Waiting time at the centre,Strongly agree,D,smartphone,Fat reading for buffalo milk looks low these days.
+R0128,C01,1-2 animals,2026-10-05,FO-2,4.2,under 10 min,Other,4,A;B,basic phone,
+R0129,C05,6+ animals,2026-10-08,FO-4,22.3,under 10 min,Payment timing,2,,smartphone,
+R0130,C05,6+ animals,2026-10-24,FO-2,28.5,under 10 min,Trust in fat reading,Agree,C,smartphone,
+R0131,C10,3-5 animals,2026-10-07,FO-2,10.4,10-20 min,Rate per litre,2,,basic phone,
+R0132,C09,3-5 animals,2026-10-17,FO-3,7.2,under 10 min,Waiting time at the centre,4,B;C;E,basic phone,"Machine prints slowly at our centre, the operator writes by hand."
+R0133,C10,6+ animals,2026-10-13,FO-4,20.8,10-20 min,Rate per litre,4,A;C,basic phone,
+R0134,C02,3-5 animals,2026-10-17,FO-2,10.4,under 10 min,Other,3,B;C,shared phone,"I wait more than half an hour every evening, milk gets warm."
+R0135,C07,1-2 animals,2026-10-12,FO-2,3.2,under 10 min,Payment timing,5,A,basic phone,
+R0136,C05,6+ animals,2026-10-12,FO-3,29.8,under 10 min,Payment timing,3,B;C,no phone,Fat reading for buffalo milk looks low these days.
+R0137,C03,3-5 animals,2026-10-12,FO-1,10.5,under 10 min,Waiting time at the centre,2,,smartphone,"Large cans take time, keep a separate line for big suppliers."
+R0138,C09,1-2 animals,2026-10-19,FO-2,5.9,10-20 min,Rate per litre,2,,no phone,Please start collection a little earlier.
+R0139,C02,6+ animals,2026-10-13,FO-3,27.7,under 10 min,Rate per litre,2,,smartphone,
+R0140,C08,1-2 animals,2026-10-12,FO-2,5.8,over 40 min,Payment timing,5,C;D,basic phone,
+R0141,C03,3-5 animals,2026-10-19,FO-4,14.3,under 10 min,Waiting time at the centre,3,B;C,smartphone,Payment slip print is too light to read.
+R0142,C08,1-2 animals,2026-10-07,FO-2,4.0,under 10 min,Waiting time at the centre,4,D,basic phone,Operator is polite and fast.
+R0143,C10,6+ animals,2026-10-15,FO-1,29.1,10-20 min,Waiting time at the centre,1,,smartphone,"Large cans take time, keep a separate line for big suppliers."
+R0144,C08,3-5 animals,2026-10-20,FO-4,13.2,20-40 min,Trust in fat reading,5,A;B;C;D,basic phone,
+R0145,C03,3-5 animals,2026-10-24,FO-4,12.5,under 10 min,Waiting time at the centre,2,,basic phone,
+R0146,C03,3-5 animals,2026-10-08,FO-3,7.4,20-40 min,Waiting time at the centre,5,A;C;E,basic phone,
+R0147,C08,6+ animals,2026-10-16,FO-3,25.5,10-20 min,Payment timing,1,,smartphone,
+R0148,C06,1-2 animals,2026-10-19,FO-1,5.9,over 40 min,Waiting time at the centre,4,B;C;D,basic phone,
+R0149,C08,6+ animals,2026-10-21,FO-2,20.3,under 10 min,Other,3,C;D,basic phone,Please start collection a little earlier.
+R0150,C09,6+ animals,2026-10-22,FO-2,19.1,under 10 min,Waiting time at the centre,1,,shared phone,
+R0151,C03,3-5 animals,2026-10-15,FO-2,11.0,under 10 min,Waiting time at the centre,1,,smartphone,
+R0152,C05,1-2 animals,2026-10-13,FO-1,6.1,under 10 min,Rate per litre,4,B;C,basic phone,"Evening time is the problem, morning is fine."
+R0153,C10,3-5 animals,2026-10-06,FO-1,12.3,over 40 min,Payment timing,1,,basic phone,Payment slip print is too light to read.
+R0154,C06,6+ animals,2026-10-16,FO-1,34.3,under 10 min,Payment timing,2,,smartphone,"Large cans take time, keep a separate line for big suppliers."
+R0155,C08,3-5 animals,2026-10-10,FO-1,13.2,under 10 min,Waiting time at the centre,5,C;D,shared phone,Fat reading for buffalo milk looks low these days.
+R0156,C09,3-5 animals,2026-10-06,FO-4,9.5,10-20 min,Waiting time at the centre,2,,basic phone,
+R0157,C01,1-2 animals,2026-10-09,FO-2,4.0,under 10 min,Other,3,A;B;C,shared phone,
+R0158,C10,1-2 animals,2026-10-15,FO-1,3.7,under 10 min,Other,3,A;B;C,basic phone,
+R0159,C08,1-2 animals,2026-10-15,FO-3,3.6,10-20 min,Waiting time at the centre,4,B;D,shared phone,
+R0160,C10,1-2 animals,2026-10-24,FO-2,3.9,10-20 min,Waiting time at the centre,2,,smartphone,"I come after field work, so I can only come late."
+R0161,C08,3-5 animals,2026-10-19,FO-3,8.5,20-40 min,Waiting time at the centre,2,,basic phone,
+R0162,C04,3-5 animals,2026-10-12,FO-1,7.8,I do not pour in the evening,Trust in fat reading,4,B;C;E,basic phone,
+R0163,C05,6+ animals,2026-10-11,FO-3,15.4,under 10 min,Waiting time at the centre,2,,smartphone,Fat reading for buffalo milk looks low these days.
+R0164,C01,3-5 animals,2026-10-18,FO-1,5.7,under 10 min,Payment timing,2,,basic phone,
+R0165,C03,6+ animals,2026-10-16,FO-2,29.2,under 10 min,Payment timing,4,B;C;D,smartphone,
+R0166,C04,3-5 animals,2026-10-19,FO-3,11.9,under 10 min,Waiting time at the centre,3,B,basic phone,
+R0167,C05,6+ animals,2026-10-22,FO-1,33.0,under 10 min,Other,Disagree,,smartphone,
+R0168,C03,6+ animals,2026-10-16,FO-4,17.3,over 40 min,Rate per litre,1,,smartphone,
+R0169,C01,1-2 animals,2026-10-19,FO-2,3.7,under 10 min,Waiting time at the centre,2,,shared phone,
+R0170,C10,3-5 animals,2026-10-06,FO-3,8.7,20-40 min,Other,3,B;C;D,basic phone,
+R0171,C01,6+ animals,2026-10-24,FO-1,26.2,under 10 min,Rate per litre,1,,basic phone,Evening line is very long after 6 pm.
+R0172,C10,6+ animals,2026-10-22,FO-2,31.7,over 40 min,Waiting time at the centre,5,C;D,smartphone,
+R0173,C03,6+ animals,2026-10-07,FO-1,18.5,over 40 min,Trust in fat reading,1,,smartphone,Please send the payment SMS also.
+R0174,C01,3-5 animals,2026-10-13,FO-3,6.1,under 10 min,Trust in fat reading,2,,smartphone,
+R0175,C06,6+ animals,2026-10-18,FO-2,33.5,over 40 min,Payment timing,Agree,B;C,smartphone,
+R0176,C06,6+ animals,2026-10-14,FO-4,14.1,over 40 min,Waiting time at the centre,5,A;C,smartphone,Payment every 10 days is fine.
+R0177,C07,6+ animals,2026-10-17,FO-4,15.0,I do not pour in the evening,Other,3,B,basic phone,
+R0178,C10,1-2 animals,2026-10-06,FO-4,5.4,over 40 min,Rate per litre,Strongly agree,A;B;D,smartphone,"Fixed time will not work for me, milking time changes."
+R0179,C07,1-2 animals,2026-10-23,FO-3,2.5,under 10 min,Other,4,A;B,basic phone,
+R0180,C05,3-5 animals,2026-10-12,FO-2,9.6,under 10 min,Trust in fat reading,1,,shared phone,
+R0181,C07,6+ animals,2026-10-10,FO-3,26.0,under 10 min,Payment timing,3,B;C,basic phone,
+R0182,C08,3-5 animals,2026-10-13,FO-3,7.4,under 10 min,Waiting time at the centre,2,,basic phone,
+R0183,C04,3-5 animals,2026-10-20,FO-4,7.8,under 10 min,Payment timing,4,A;B;C,basic phone,
+R0184,C10,1-2 animals,2026-10-17,FO-3,2.8,under 10 min,Waiting time at the centre,1,,basic phone,"Light at the centre is not working, hard to see in the evening."
+R0185,C07,1-2 animals,2026-10-20,FO-1,4.0,under 10 min,Payment timing,5,A;B;C,basic phone,
+R0186,C08,6+ animals,2026-10-11,FO-2,20.1,under 10 min,Waiting time at the centre,3,A;B;C,basic phone,"I prefer coming early, before 5:30."
+R0187,C01,3-5 animals,2026-10-07,FO-1,10.3,under 10 min,Waiting time at the centre,4,B;C,basic phone,
+R0188,C01,1-2 animals,2026-10-18,FO-3,2.9,under 10 min,Rate per litre,3,A;B;C,smartphone,
+R0189,C05,1-2 animals,2026-10-24,FO-2,3.7,under 10 min,Waiting time at the centre,4,D;E,basic phone,Please start collection a little earlier.
+R0190,C05,1-2 animals,2026-10-17,FO-3,4.7,under 10 min,Payment timing,5,B,smartphone,
+R0191,C06,3-5 animals,2026-10-17,FO-1,10.1,over 40 min,Waiting time at the centre,4,B;C;D,smartphone,"Line bahut lambi hai, please add one more machine."
+R0192,C09,1-2 animals,2026-10-17,FO-4,5.1,under 10 min,Rate per litre,4,C;D,smartphone,"Need a shed, we stand in the sun before 6."
+R0193,C09,3-5 animals,2026-10-20,FO-3,13.9,over 40 min,Other,Agree,B;C,basic phone,
+R0194,C03,3-5 animals,2026-10-10,FO-1,8.5,under 10 min,Payment timing,5,D;E,basic phone,
+R0195,C05,3-5 animals,2026-10-14,FO-2,14.4,under 10 min,Trust in fat reading,4,B;C;D,smartphone,
+R0196,C02,3-5 animals,2026-10-24,FO-2,10.5,under 10 min,Rate per litre,3,A;B;C,smartphone,
+R0197,C10,6+ animals,2026-10-21,FO-3,21.0,over 40 min,Other,5,D,smartphone,
+R0198,C10,6+ animals,2026-10-21,FO-1,20.0,10-20 min,Trust in fat reading,5,D,no phone,"Fixed time will not work for me, milking time changes."
+R0199,C01,3-5 animals,2026-10-08,FO-1,6.5,under 10 min,Trust in fat reading,DK,,basic phone,"Mobile network is weak in our area, SMS may not reach."
+R0200,C06,6+ animals,2026-10-08,FO-3,13.5,over 40 min,Waiting time at the centre,4,C;D,smartphone,"Children bring the milk in the evening, they cannot wait long."
+R0201,C06,3-5 animals,2026-10-17,FO-4,11.2,over 40 min,Waiting time at the centre,4,A;B,smartphone,"Fixed time will not work for me, milking time changes."
+R0202,C09,1-2 animals,2026-10-17,FO-2,3.9,20-40 min,Payment timing,5,A;B,shared phone,
+R0203,C03,3-5 animals,2026-10-16,FO-2,7.2,10-20 min,Waiting time at the centre,2,,smartphone,
+R0204,C03,1-2 animals,2026-10-21,FO-2,6.2,under 10 min,Waiting time at the centre,4,C,smartphone,
+R0205,C06,3-5 animals,2026-10-19,FO-3,5.7,over 40 min,Trust in fat reading,2,,no phone,
+R0206,C04,6+ animals,2026-10-24,FO-3,24.9,under 10 min,Payment timing,Disagree,,smartphone,
+R0207,C01,6+ animals,2026-10-09,FO-1,16.8,under 10 min,Trust in fat reading,4,B;C;D,smartphone,
+R0208,C03,3-5 animals,2026-10-24,FO-2,6.6,over 40 min,Waiting time at the centre,2,,basic phone,
+R0209,C01,6+ animals,2026-10-24,FO-3,27.7,under 10 min,Other,2,,smartphone,
+R0210,C03,6+ animals,2026-10-23,FO-3,16.4,under 10 min,Other,1,,smartphone,
+R0211,C02,3-5 animals,2026-10-11,FO-4,9.1,under 10 min,Payment timing,5,B;C;D;E,basic phone,
+R0212,C03,6+ animals,2026-10-23,FO-4,20.4,20-40 min,Other,2,,basic phone,"Children bring the milk in the evening, they cannot wait long."
+R0213,C08,6+ animals,2026-10-19,FO-3,26.3,under 10 min,Waiting time at the centre,2,,smartphone,"Children bring the milk in the evening, they cannot wait long."
+R0214,C02,3-5 animals,2026-10-23,FO-3,8.6,20-40 min,Rate per litre,2,,smartphone,"Children bring the milk in the evening, they cannot wait long."
+R0215,C09,3-5 animals,2026-10-10,FO-2,5.5,over 40 min,Waiting time at the centre,4,B;C;D;E,smartphone,Fat reading for buffalo milk looks low these days.
+R0216,C06,3-5 animals,2026-10-18,FO-1,6.8,under 10 min,Waiting time at the centre,5,A;C,basic phone,
+R0217,C03,1-2 animals,2026-10-18,FO-1,4.5,under 10 min,Waiting time at the centre,4,C;D;E,basic phone,Rate is less than what private collectors offer.
+R0218,C09,6+ animals,2026-10-12,FO-2,29.0,over 40 min,Waiting time at the centre,1,,basic phone,"Give us a fixed time, we will come at that time."
+R0219,C01,1-2 animals,2026-10-07,FO-4,3.0,under 10 min,Waiting time at the centre,1,,basic phone,
+R0220,C05,3-5 animals,2026-10-22,FO-3,11.0,under 10 min,Payment timing,1,,basic phone,
+R0221,C02,3-5 animals,2026-10-12,FO-4,9.1,under 10 min,Waiting time at the centre,3,B;C,basic phone,"Mobile network is weak in our area, SMS may not reach."
+R0222,C09,6+ animals,2026-10-20,FO-1,22.5,20-40 min,Rate per litre,Disagree,,basic phone,"I prefer coming early, before 5:30."
+R0223,C04,1-2 animals,2026-10-20,FO-1,2.9,under 10 min,Rate per litre,4,B;D,basic phone,
+R0224,C08,3-5 animals,2026-10-05,FO-2,9.3,under 10 min,Rate per litre,4,A;B,basic phone,
+R0225,C05,6+ animals,2026-10-05,FO-3,15.9,under 10 min,Waiting time at the centre,1,,smartphone,"Evening time is the problem, morning is fine."
+R0226,C01,3-5 animals,2026-10-07,FO-1,7.9,under 10 min,Payment timing,5,B;C;D,basic phone,Queue is fine on most days.
+R0227,C02,3-5 animals,2026-10-17,FO-1,11.8,20-40 min,Rate per litre,3,A;B,basic phone,
+R0228,C03,6+ animals,2026-10-07,FO-3,19.6,over 40 min,Waiting time at the centre,1,,smartphone,Please send the payment SMS also.
+R0229,C01,6+ animals,2026-10-20,FO-2,18.0,under 10 min,Trust in fat reading,2,,shared phone,SMS is fine but my phone is with my son during the day.
+R0230,C01,1-2 animals,2026-10-20,FO-4,4.8,under 10 min,Payment timing,DK,,smartphone,"Line bahut lambi hai, please add one more machine."
+R0231,C07,3-5 animals,2026-10-23,FO-3,7.2,under 10 min,Waiting time at the centre,2,,smartphone,
+R0232,C08,6+ animals,2026-10-15,FO-3,30.4,under 10 min,Other,4,C,smartphone,
+R0233,C09,6+ animals,2026-10-23,FO-1,31.3,under 10 min,Payment timing,2,,smartphone,
+R0234,C09,3-5 animals,2026-10-17,FO-4,9.0,under 10 min,Waiting time at the centre,4,B,no phone,
+R0235,C09,1-2 animals,2026-10-08,FO-2,6.0,under 10 min,Rate per litre,4,B,smartphone,
+R0236,C09,1-2 animals,2026-10-18,FO-4,6.1,10-20 min,Other,DK,,no phone,Small farmers should not wait behind the big tankers.
+R0237,C05,3-5 animals,2026-10-08,FO-3,9.3,10-20 min,Rate per litre,3,A;B,shared phone,Queue is fine on most days.
+R0238,C03,1-2 animals,2026-10-08,FO-1,3.5,10-20 min,Waiting time at the centre,3,A;C,basic phone,
+R0239,C05,3-5 animals,2026-10-20,FO-1,6.5,under 10 min,Payment timing,DK,,basic phone,
+R0240,C03,6+ animals,2026-10-24,FO-4,21.4,10-20 min,Waiting time at the centre,2,,smartphone,
+R0241,C01,3-5 animals,2026-10-06,FO-1,7.9,under 10 min,Rate per litre,Not sure,D;E,basic phone,
+R0242,C05,3-5 animals,2026-10-17,FO-1,13.2,under 10 min,Other,2,,basic phone,
+R0243,C09,1-2 animals,2026-10-12,FO-4,3.3,under 10 min,Payment timing,5,B;C;D,basic phone,
+R0244,C04,1-2 animals,2026-10-24,FO-3,4.6,under 10 min,Payment timing,4,A;B;C;D,smartphone,"Large cans take time, keep a separate line for big suppliers."
+R0245,C01,3-5 animals,2026-10-17,FO-4,6.7,under 10 min,Rate per litre,Disagree,,basic phone,No issue with waiting.
+R0246,C01,3-5 animals,2026-10-13,FO-2,14.0,under 10 min,Payment timing,4,A;B;C,smartphone,
+R0247,C02,3-5 animals,2026-10-22,FO-4,11.4,under 10 min,Trust in fat reading,5,B,smartphone,
+R0248,C02,1-2 animals,2026-10-12,FO-3,6.8,10-20 min,Rate per litre,5,A;C;D,basic phone,
+R0249,C02,6+ animals,2026-10-09,FO-4,29.9,10-20 min,Payment timing,DK,,smartphone,
+R0250,C03,1-2 animals,2026-10-20,FO-4,3.7,20-40 min,Payment timing,5,A;B;C;D,basic phone,"Mobile network is weak in our area, SMS may not reach."
+R0251,C05,3-5 animals,2026-10-15,FO-3,9.7,under 10 min,Trust in fat reading,4,A;B;C;D,shared phone,
+R0252,C09,1-2 animals,2026-10-12,FO-2,5.2,20-40 min,Rate per litre,4,C;D,shared phone,Evening line is very long after 6 pm.
+R0253,C09,1-2 animals,2026-10-13,FO-1,3.8,20-40 min,Waiting time at the centre,4,B,smartphone,
+R0254,C06,1-2 animals,2026-10-18,FO-4,2.7,20-40 min,Payment timing,Agree,C;D;E,no phone,
+R0255,C09,6+ animals,2026-10-22,FO-1,17.3,20-40 min,Waiting time at the centre,4,B;C,smartphone,
+R0256,C07,1-2 animals,2026-10-05,FO-4,4.8,under 10 min,Payment timing,4,C,basic phone,Operator is polite and fast.
+R0257,C06,1-2 animals,2026-10-20,FO-2,3.7,over 40 min,Waiting time at the centre,2,,basic phone,Payment every 10 days is fine.
+R0258,C04,6+ animals,2026-10-16,FO-2,31.4,under 10 min,Rate per litre,3,A;B;C,basic phone,"Light at the centre is not working, hard to see in the evening."
+R0259,C05,3-5 animals,2026-10-18,FO-2,9.4,under 10 min,Rate per litre,4,B,basic phone,"Children bring the milk in the evening, they cannot wait long."
+R0260,C08,6+ animals,2026-10-22,FO-1,15.9,20-40 min,Rate per litre,1,,smartphone,
+R0261,C01,1-2 animals,2026-10-11,FO-2,3.3,under 10 min,Waiting time at the centre,4,A;B,basic phone,"Light at the centre is not working, hard to see in the evening."
+R0262,C10,1-2 animals,2026-10-14,FO-1,2.7,under 10 min,Payment timing,1,,basic phone,"Line bahut lambi hai, please add one more machine."
+R0263,C02,1-2 animals,2026-10-24,FO-4,5.4,under 10 min,Other,3,C;D;E,basic phone,
+R0264,C08,3-5 animals,2026-10-07,FO-1,11.6,under 10 min,Waiting time at the centre,2,,basic phone,"Give us a fixed time, we will come at that time."
+R0265,C03,1-2 animals,2026-10-16,FO-4,3.1,under 10 min,Waiting time at the centre,Strongly agree,A;B;C,basic phone,
+R0266,C05,3-5 animals,2026-10-10,FO-2,10.0,under 10 min,Other,4,B;C,basic phone,
+R0267,C03,3-5 animals,2026-10-24,FO-2,11.2,20-40 min,Waiting time at the centre,5,A;B,smartphone,
+R0268,C04,6+ animals,2026-10-17,FO-1,22.5,under 10 min,Payment timing,5,B;C,smartphone,
+R0269,C05,1-2 animals,2026-10-09,FO-1,4.8,under 10 min,Waiting time at the centre,2,,basic phone,
+R0270,C01,6+ animals,2026-10-21,FO-3,21.2,under 10 min,Rate per litre,2,,smartphone,"Need a shed, we stand in the sun before 6."
+R0271,C05,6+ animals,2026-10-09,FO-4,21.6,10-20 min,Rate per litre,4,B,smartphone,
+R0272,C06,6+ animals,2026-10-22,FO-1,26.9,20-40 min,Waiting time at the centre,Strongly agree,D;E,smartphone,
+R0273,C05,6+ animals,2026-10-16,FO-3,27.6,under 10 min,Payment timing,4,C,smartphone,Kabhi kabhi 40 minute lag jaata hai.
+R0274,C03,6+ animals,2026-10-15,FO-4,27.2,20-40 min,Trust in fat reading,3,A;B,smartphone,No issue with waiting.
+R0275,C05,3-5 animals,2026-10-19,FO-3,10.3,under 10 min,Trust in fat reading,5,A;B;C;D,smartphone,
+R0276,C08,6+ animals,2026-10-19,FO-1,21.3,10-20 min,Waiting time at the centre,2,,basic phone,
+R0277,C09,6+ animals,2026-10-18,FO-4,30.1,under 10 min,Rate per litre,2,,smartphone,
+R0278,C01,3-5 animals,2026-10-15,FO-3,9.3,under 10 min,Trust in fat reading,5,A;B;C,basic phone,
+R0279,C04,1-2 animals,2026-10-06,FO-4,2.5,under 10 min,Rate per litre,DK,,shared phone,
+R0280,C09,1-2 animals,2026-10-23,FO-2,2.7,10-20 min,Waiting time at the centre,3,C;D,smartphone,Payment slip print is too light to read.
+R0281,C09,1-2 animals,2026-10-16,FO-3,3.8,10-20 min,Rate per litre,1,,basic phone,
+R0282,C09,3-5 animals,2026-10-08,FO-4,13.2,10-20 min,Waiting time at the centre,1,,smartphone,
+R0283,C06,3-5 animals,2026-10-14,FO-2,8.8,20-40 min,Waiting time at the centre,1,,smartphone,
+R0284,C04,1-2 animals,2026-10-17,FO-1,3.3,under 10 min,Rate per litre,3,B;C;D,smartphone,"Large cans take time, keep a separate line for big suppliers."
+R0285,C10,1-2 animals,2026-10-09,FO-1,4.4,under 10 min,Trust in fat reading,1,,shared phone,
+R0286,C08,1-2 animals,2026-10-14,FO-4,5.1,10-20 min,Waiting time at the centre,Agree,B;D,no phone,"Line bahut lambi hai, please add one more machine."
+R0287,C05,3-5 animals,2026-10-08,FO-4,8.8,under 10 min,Trust in fat reading,4,C;D,no phone,"Children bring the milk in the evening, they cannot wait long."
+R0288,C08,1-2 animals,2026-10-17,FO-4,4.6,under 10 min,Waiting time at the centre,4,B;C,basic phone,
+R0289,C01,1-2 animals,2026-10-11,FO-1,5.6,under 10 min,Payment timing,Strongly agree,A;B;C,basic phone,
+R0290,C03,3-5 animals,2026-10-18,FO-3,13.9,under 10 min,Waiting time at the centre,4,B;C,smartphone,
+R0291,C09,1-2 animals,2026-10-19,FO-1,5.5,under 10 min,Waiting time at the centre,4,C;D,no phone,
+R0292,C08,3-5 animals,2026-10-16,FO-1,12.1,under 10 min,Waiting time at the centre,4,C;D,smartphone,
+R0293,C02,1-2 animals,2026-10-15,FO-3,4.1,10-20 min,Waiting time at the centre,5,A;B;C;D,smartphone,
+R0294,C01,3-5 animals,2026-10-13,FO-1,7.0,under 10 min,Payment timing,4,B;C;D;E,no phone,
+R0295,C02,6+ animals,2026-10-11,FO-1,23.9,under 10 min,Rate per litre,Disagree,,basic phone,
+R0296,C03,6+ animals,2026-10-05,FO-4,19.6,over 40 min,Waiting time at the centre,DK,,smartphone,
+R0297,C01,3-5 animals,2026-10-19,FO-2,11.5,under 10 min,Payment timing,2,,basic phone,
+R0298,C05,3-5 animals,2026-10-08,FO-1,10.5,10-20 min,Trust in fat reading,5,B;C;D,smartphone,
+R0299,C09,3-5 animals,2026-10-12,FO-4,6.9,under 10 min,Rate per litre,4,B,smartphone,
+R0300,C05,6+ animals,2026-10-06,FO-3,36.1,under 10 min,Trust in fat reading,2,,smartphone,"Mobile network is weak in our area, SMS may not reach."
+R0301,C10,6+ animals,2026-10-24,FO-4,22.8,under 10 min,Rate per litre,5,B,basic phone,
+R0302,C08,6+ animals,2026-10-10,FO-1,26.3,10-20 min,Rate per litre,1,,smartphone,"Large cans take time, keep a separate line for big suppliers."
+R0303,C08,1-2 animals,2026-10-09,FO-1,3.7,under 10 min,Rate per litre,2,,no phone,
+R0304,C06,3-5 animals,2026-10-11,FO-1,12.0,under 10 min,Rate per litre,DK,,basic phone,
+R0305,C04,6+ animals,2026-10-07,FO-3,27.6,under 10 min,Rate per litre,4,C,smartphone,
+R0306,C05,6+ animals,2026-10-05,FO-1,23.9,under 10 min,Trust in fat reading,3,B;C,smartphone,
+R0307,C04,3-5 animals,2026-10-19,FO-4,6.9,under 10 min,Rate per litre,5,A;B;C;D,basic phone,
+R0308,C05,3-5 animals,2026-10-08,FO-2,8.9,10-20 min,Other,Strongly agree,B;C,basic phone,
+R0309,C08,3-5 animals,2026-10-11,FO-2,7.2,10-20 min,Waiting time at the centre,1,,shared phone,
+R0310,C03,1-2 animals,2026-10-16,FO-2,5.0,under 10 min,Rate per litre,5,A;B;C;D,basic phone,
+R0311,C01,3-5 animals,2026-10-23,FO-4,10.8,under 10 min,Other,Agree,B,basic phone,
+R0312,C04,1-2 animals,2026-10-19,FO-3,5.9,under 10 min,Rate per litre,2,,shared phone,
+R0313,C06,6+ animals,2026-10-21,FO-3,15.6,20-40 min,Waiting time at the centre,5,A;B;C,smartphone,Payment slip print is too light to read.
+R0314,C03,6+ animals,2026-10-06,FO-2,23.6,10-20 min,Waiting time at the centre,1,,smartphone,
+R0315,C10,1-2 animals,2026-10-17,FO-2,5.1,under 10 min,Waiting time at the centre,3,B;C;D,shared phone,
+R0316,C10,3-5 animals,2026-10-15,FO-4,12.3,under 10 min,Waiting time at the centre,2,,basic phone,
+R0317,C10,6+ animals,2026-10-16,FO-4,29.2,over 40 min,Other,2,,smartphone,Please send the payment SMS also.
+R0318,C01,3-5 animals,2026-10-12,FO-1,10.5,I do not pour in the evening,Payment timing,4,A;B;C,basic phone,
+R0319,C08,3-5 animals,2026-10-12,FO-1,11.3,under 10 min,Waiting time at the centre,4,B;C,smartphone,
+R0320,C05,6+ animals,2026-10-24,FO-1,28.0,under 10 min,Waiting time at the centre,4,B;C,smartphone,
+R0321,C07,6+ animals,2026-10-11,FO-4,26.2,10-20 min,Rate per litre,3,B;C;D,smartphone,"Evening time is the problem, morning is fine."
+R0322,C01,1-2 animals,2026-10-17,FO-3,4.2,under 10 min,Rate per litre,5,B;D,basic phone,Kabhi kabhi 40 minute lag jaata hai.
+R0323,C01,6+ animals,2026-10-07,FO-2,21.3,under 10 min,Rate per litre,1,,smartphone,Payment every 10 days is fine.
+R0324,C09,6+ animals,2026-10-08,FO-2,20.6,10-20 min,Waiting time at the centre,1,,no phone,
+R0325,C02,1-2 animals,2026-10-09,FO-2,3.7,10-20 min,Rate per litre,4,A;B,smartphone,
+R0326,C01,3-5 animals,2026-10-10,FO-1,7.8,under 10 min,Rate per litre,5,B;C;D,basic phone,
+R0327,C07,1-2 animals,2026-10-13,FO-2,5.1,under 10 min,Waiting time at the centre,3,B;C;D,basic phone,
+R0328,C02,6+ animals,2026-10-13,FO-3,32.6,under 10 min,Other,2,,smartphone,
+R0329,C10,3-5 animals,2026-10-20,FO-2,11.5,20-40 min,Payment timing,5,A;B;C;E,basic phone,
+R0330,C08,3-5 animals,2026-10-15,FO-3,12.1,over 40 min,Payment timing,Disagree,,smartphone,Please send the payment SMS also.
+R0331,C06,1-2 animals,2026-10-10,FO-1,2.9,under 10 min,Rate per litre,1,,basic phone,
+R0332,C03,1-2 animals,2026-10-11,FO-2,2.4,10-20 min,Trust in fat reading,4,B;C;D,no phone,
+R0333,C05,1-2 animals,2026-10-16,FO-3,2.4,under 10 min,Payment timing,1,,shared phone,
+R0334,C05,1-2 animals,2026-10-10,FO-3,5.2,under 10 min,Other,5,C;D,basic phone,
+R0335,C10,1-2 animals,2026-10-15,FO-2,3.7,20-40 min,Rate per litre,4,A;B,shared phone,
+R0336,C03,1-2 animals,2026-10-21,FO-1,2.9,under 10 min,Other,4,A,basic phone,
+R0337,C01,6+ animals,2026-10-14,FO-2,19.9,I do not pour in the evening,Rate per litre,5,D,smartphone,
+R0338,C06,1-2 animals,2026-10-22,FO-2,5.2,under 10 min,Rate per litre,4,C;D,shared phone,
+R0339,C10,3-5 animals,2026-10-18,FO-3,7.7,under 10 min,Payment timing,3,C;D,basic phone,
+R0340,C02,1-2 animals,2026-10-05,FO-2,2.9,under 10 min,Waiting time at the centre,4,A;B,basic phone,"I prefer coming early, before 5:30."
+R0341,C10,1-2 animals,2026-10-16,FO-3,3.9,over 40 min,Trust in fat reading,2,,basic phone,"Light at the centre is not working, hard to see in the evening."
+R0342,C09,6+ animals,2026-10-07,FO-4,35.9,10-20 min,Waiting time at the centre,4,D,smartphone,
+R0343,C03,3-5 animals,2026-10-08,FO-1,12.4,10-20 min,Waiting time at the centre,4,A;B;C,basic phone,"I wait more than half an hour every evening, milk gets warm."
+R0344,C06,3-5 animals,2026-10-08,FO-1,6.2,over 40 min,Waiting time at the centre,4,C,smartphone,
+R0345,C08,6+ animals,2026-10-05,FO-3,23.1,20-40 min,Waiting time at the centre,2,,smartphone,
+R0346,C05,3-5 animals,2026-10-21,FO-1,7.8,under 10 min,Trust in fat reading,4,B;D,basic phone,
+R0347,C06,3-5 animals,2026-10-24,FO-2,8.4,over 40 min,Trust in fat reading,5,B;D,shared phone,"Mobile network is weak in our area, SMS may not reach."
+R0348,C01,1-2 animals,2026-10-21,FO-3,3.1,under 10 min,Payment timing,Strongly agree,A;B;C,basic phone,"Children bring the milk in the evening, they cannot wait long."
+R0349,C09,1-2 animals,2026-10-14,FO-4,3.8,under 10 min,Other,4,A;B;C;D,basic phone,Payment every 10 days is fine.
+R0350,C10,6+ animals,2026-10-21,FO-2,21.2,under 10 min,Waiting time at the centre,4,C;D,smartphone,
+R0351,C07,6+ animals,2026-10-07,FO-4,18.9,under 10 min,Payment timing,2,,smartphone,"Machine prints slowly at our centre, the operator writes by hand."
+R0352,C02,1-2 animals,2026-10-13,FO-3,5.4,under 10 min,Trust in fat reading,4,D,basic phone,
+R0353,C03,1-2 animals,2026-10-23,FO-1,3.3,over 40 min,Trust in fat reading,1,,basic phone,
+R0354,C02,6+ animals,2026-10-12,FO-3,19.6,under 10 min,Other,4,C;D,smartphone,
+R0355,C05,3-5 animals,2026-10-07,FO-2,10.4,under 10 min,Payment timing,3,B;C;D,basic phone,
+R0356,C03,6+ animals,2026-10-23,FO-1,20.3,20-40 min,Waiting time at the centre,3,C,smartphone,
+R0357,C04,1-2 animals,2026-10-20,FO-3,6.7,under 10 min,Rate per litre,4,C;D,smartphone,
+R0358,C03,6+ animals,2026-10-22,FO-4,27.1,under 10 min,Trust in fat reading,5,B;C;D,smartphone,"Children bring the milk in the evening, they cannot wait long."
+R0359,C07,1-2 animals,2026-10-06,FO-1,5.2,I do not pour in the evening,Payment timing,4,E,basic phone,"Give us a fixed time, we will come at that time."
+R0360,C02,6+ animals,2026-10-23,FO-4,21.3,under 10 min,Waiting time at the centre,2,,basic phone,
+R0361,C10,3-5 animals,2026-10-08,FO-1,12.9,under 10 min,Rate per litre,3,B;C;E,basic phone,
+R0362,C07,6+ animals,2026-10-15,FO-3,29.7,under 10 min,Waiting time at the centre,DK,,smartphone,
+R0363,C07,1-2 animals,2026-10-18,FO-1,4.7,under 10 min,Trust in fat reading,3,A;B;C,shared phone,
+R0364,C04,3-5 animals,2026-10-09,FO-1,10.6,under 10 min,Waiting time at the centre,DK,,no phone,Evening line is very long after 6 pm.
+R0365,C07,6+ animals,2026-10-19,FO-4,22.9,under 10 min,Waiting time at the centre,2,,smartphone,
+R0366,C01,6+ animals,2026-10-24,FO-4,33.5,under 10 min,Waiting time at the centre,2,,smartphone,Rate is less than what private collectors offer.
+R0367,C07,3-5 animals,2026-10-13,FO-4,10.0,under 10 min,Waiting time at the centre,2,,basic phone,
+R0368,C07,3-5 animals,2026-10-11,FO-4,9.5,under 10 min,Rate per litre,4,A;B;C;D,smartphone,
+R0369,C07,3-5 animals,2026-10-21,FO-4,8.9,under 10 min,Payment timing,1,,smartphone,Kabhi kabhi 40 minute lag jaata hai.
+R0370,C06,3-5 animals,2026-10-14,FO-2,11.5,over 40 min,Waiting time at the centre,Agree,A;C;D,smartphone,
+R0371,C01,6+ animals,2026-10-20,FO-4,21.3,under 10 min,Rate per litre,Strongly disagree,,smartphone,
+R0372,C06,3-5 animals,2026-10-24,FO-4,6.9,over 40 min,Waiting time at the centre,5,B;D,basic phone,"I come after field work, so I can only come late."
+R0373,C05,6+ animals,2026-10-22,FO-3,26.9,under 10 min,Rate per litre,1,,no phone,No issue with waiting.
+R0374,C08,6+ animals,2026-10-19,FO-2,22.1,10-20 min,Payment timing,1,,smartphone,Please start collection a little earlier.
+R0375,C08,3-5 animals,2026-10-21,FO-3,14.3,20-40 min,Payment timing,5,B,basic phone,
+R0376,C07,6+ animals,2026-10-08,FO-4,19.2,under 10 min,Payment timing,2,,smartphone,
+R0377,C04,1-2 animals,2026-10-23,FO-2,2.5,under 10 min,Waiting time at the centre,5,A;B;C,smartphone,
+R0378,C09,3-5 animals,2026-10-06,FO-3,11.5,10-20 min,Waiting time at the centre,5,C;D,basic phone,
+R0379,C01,3-5 animals,2026-10-24,FO-1,9.4,under 10 min,Rate per litre,4,D,smartphone,"Machine prints slowly at our centre, the operator writes by hand."
+R0380,C04,3-5 animals,2026-10-23,FO-2,8.1,under 10 min,Rate per litre,4,C,basic phone,
+R0381,C10,1-2 animals,2026-10-07,FO-1,3.6,20-40 min,Other,1,,basic phone,"I come after field work, so I can only come late."
+R0382,C06,6+ animals,2026-10-11,FO-3,22.0,under 10 min,Waiting time at the centre,1,,smartphone,Fat reading for buffalo milk looks low these days.
+R0383,C02,3-5 animals,2026-10-14,FO-2,9.1,10-20 min,Waiting time at the centre,4,C;D,basic phone,
+R0384,C09,3-5 animals,2026-10-22,FO-1,8.3,under 10 min,Waiting time at the centre,2,,no phone,
+R0385,C04,1-2 animals,2026-10-10,FO-1,5.9,under 10 min,Rate per litre,2,,no phone,
+R0386,C05,1-2 animals,2026-10-19,FO-2,3.4,under 10 min,Trust in fat reading,2,,smartphone,
+R0387,C03,1-2 animals,2026-10-06,FO-4,5.6,20-40 min,Waiting time at the centre,3,A;B;C,smartphone,Fat reading for buffalo milk looks low these days.
+R0388,C08,3-5 animals,2026-10-14,FO-3,11.6,over 40 min,Waiting time at the centre,4,A,smartphone,
+R0389,C10,1-2 animals,2026-10-22,FO-2,2.8,10-20 min,Payment timing,3,B;C;D,smartphone,
+R0390,C03,3-5 animals,2026-10-18,FO-2,10.0,under 10 min,Payment timing,1,,smartphone,
+R0391,C03,1-2 animals,2026-10-11,FO-4,6.8,over 40 min,Waiting time at the centre,2,,shared phone,Fat reading for buffalo milk looks low these days.
+R0392,C08,3-5 animals,2026-10-10,FO-3,11.4,20-40 min,Payment timing,4,C;D,basic phone,
+R0393,C06,3-5 animals,2026-10-10,FO-1,9.3,over 40 min,Waiting time at the centre,2,,smartphone,Please send the payment SMS also.
+R0394,C05,1-2 animals,2026-10-15,FO-4,4.9,under 10 min,Trust in fat reading,4,B;C;D;E,smartphone,
+R0395,C07,1-2 animals,2026-10-24,FO-1,4.3,under 10 min,Waiting time at the centre,2,,smartphone,
+R0396,C02,1-2 animals,2026-10-19,FO-1,4.6,under 10 min,Trust in fat reading,5,C;D;E,smartphone,
+R0397,C09,6+ animals,2026-10-07,FO-4,17.5,under 10 min,Rate per litre,2,,smartphone,
+R0398,C01,1-2 animals,2026-10-07,FO-2,5.3,under 10 min,Other,3,A;B;C;D,basic phone,"Mobile network is weak in our area, SMS may not reach."
+R0399,C08,3-5 animals,2026-10-07,FO-4,6.1,10-20 min,Trust in fat reading,2,,smartphone,"Line bahut lambi hai, please add one more machine."
+R0400,C02,1-2 animals,2026-10-10,FO-3,6.1,I do not pour in the evening,Waiting time at the centre,2,,shared phone,
+R0401,C09,3-5 animals,2026-10-18,FO-1,7.6,20-40 min,Payment timing,5,C;D,basic phone,
+R0402,C02,3-5 animals,2026-10-15,FO-2,13.5,under 10 min,Other,1,,basic phone,
+R0403,C05,3-5 animals,2026-10-09,FO-2,10.9,10-20 min,Other,2,,basic phone,"Large cans take time, keep a separate line for big suppliers."
+R0404,C10,3-5 animals,2026-10-23,FO-4,12.9,20-40 min,Other,2,,basic phone,
+R0405,C08,3-5 animals,2026-10-18,FO-4,13.2,20-40 min,Waiting time at the centre,DK,,no phone,
+R0406,C03,1-2 animals,2026-10-10,FO-4,3.6,over 40 min,Waiting time at the centre,Agree,B,no phone,
+R0407,C06,6+ animals,2026-10-16,FO-1,23.6,20-40 min,Waiting time at the centre,2,,basic phone,Payment slip print is too light to read.
+R0408,C08,6+ animals,2026-10-19,FO-3,28.7,under 10 min,Waiting time at the centre,2,,smartphone,Small farmers should not wait behind the big tankers.
+R0409,C05,6+ animals,2026-10-16,FO-1,13.8,under 10 min,Other,5,B;C,basic phone,
+R0410,C04,1-2 animals,2026-10-19,FO-2,5.4,under 10 min,Rate per litre,3,B;C;E,basic phone,
+R0411,C03,1-2 animals,2026-10-20,FO-2,5.8,10-20 min,Trust in fat reading,3,A;B;C;D,no phone,
+R0412,C09,3-5 animals,2026-10-06,FO-3,5.9,under 10 min,Rate per litre,2,,shared phone,
+R0413,C01,1-2 animals,2026-10-07,FO-1,3.6,under 10 min,Rate per litre,3,A;B;C,no phone,"Mobile network is weak in our area, SMS may not reach."
+R0414,C10,6+ animals,2026-10-11,FO-3,20.7,under 10 min,Payment timing,3,C;D;E,smartphone,
+R0415,C05,6+ animals,2026-10-14,FO-1,20.9,under 10 min,Trust in fat reading,4,A;B,smartphone,
+R0416,C08,1-2 animals,2026-10-08,FO-1,5.7,over 40 min,Waiting time at the centre,4,C,smartphone,
+R0417,C09,6+ animals,2026-10-05,FO-1,16.3,under 10 min,Rate per litre,5,C;D,smartphone,
+R0418,C05,6+ animals,2026-10-20,FO-1,30.5,I do not pour in the evening,Rate per litre,5,B;C;D,basic phone,
+R0419,C03,3-5 animals,2026-10-13,FO-1,9.7,20-40 min,Rate per litre,Disagree,,smartphone,
+R0420,C06,6+ animals,2026-10-10,FO-1,17.8,20-40 min,Waiting time at the centre,4,B,smartphone,
+R0421,C05,3-5 animals,2026-10-20,FO-3,14.0,under 10 min,Waiting time at the centre,4,C,basic phone,Please start collection a little earlier.
+R0422,C02,1-2 animals,2026-10-07,FO-2,5.3,under 10 min,Payment timing,4,D;E,basic phone,
+R0423,C10,1-2 animals,2026-10-20,FO-2,5.3,20-40 min,Waiting time at the centre,Strongly agree,A;B;C,smartphone,
+R0424,C06,3-5 animals,2026-10-14,FO-1,8.9,20-40 min,Waiting time at the centre,5,C;D,basic phone,
+R0425,C06,1-2 animals,2026-10-24,FO-4,2.9,over 40 min,Waiting time at the centre,5,B;C;D,shared phone,
+R0426,C09,6+ animals,2026-10-05,FO-3,25.0,over 40 min,Other,2,,smartphone,
+R0427,C07,6+ animals,2026-10-15,FO-3,14.7,under 10 min,Payment timing,1,,smartphone,
+R0428,C04,1-2 animals,2026-10-22,FO-2,6.5,under 10 min,Rate per litre,3,B;C;D,shared phone,
+R0429,C03,6+ animals,2026-10-16,FO-3,28.6,20-40 min,Waiting time at the centre,DK,,smartphone,"Fixed time will not work for me, milking time changes."
+R0430,C03,1-2 animals,2026-10-24,FO-2,6.5,under 10 min,Waiting time at the centre,4,B;C,shared phone,
+R0431,C07,1-2 animals,2026-10-22,FO-2,3.0,under 10 min,Rate per litre,5,A;B;C;D,smartphone,
+R0432,C04,3-5 animals,2026-10-19,FO-3,7.3,under 10 min,Other,4,C,shared phone,
+R0433,C09,1-2 animals,2026-10-17,FO-3,6.3,under 10 min,Waiting time at the centre,4,A;B;C;D,basic phone,Small farmers should not wait behind the big tankers.
+R0434,C02,1-2 animals,2026-10-07,FO-2,5.4,under 10 min,Rate per litre,5,E,smartphone,"I prefer coming early, before 5:30."
+R0435,C10,3-5 animals,2026-10-16,FO-1,11.8,20-40 min,Payment timing,4,B;C,smartphone,
+R0436,C03,3-5 animals,2026-10-20,FO-4,6.6,20-40 min,Waiting time at the centre,5,B,basic phone,"I come after field work, so I can only come late."
+R0437,C03,3-5 animals,2026-10-19,FO-4,10.6,20-40 min,Waiting time at the centre,3,B;C;D,smartphone,
+R0438,C04,1-2 animals,2026-10-18,FO-1,4.1,under 10 min,Rate per litre,Strongly agree,C;D,smartphone,Payment every 10 days is fine.
+R0439,C07,1-2 animals,2026-10-08,FO-4,2.7,under 10 min,Rate per litre,5,B;C,basic phone,Token system is good but the machine is slow.
+R0440,C03,6+ animals,2026-10-10,FO-4,24.7,20-40 min,Waiting time at the centre,1,,smartphone,
+R0441,C08,3-5 animals,2026-10-24,FO-2,8.0,under 10 min,Waiting time at the centre,2,,basic phone,"Fixed time will not work for me, milking time changes."
+R0442,C08,1-2 animals,2026-10-13,FO-4,5.3,20-40 min,Waiting time at the centre,4,A;B;C,basic phone,
+R0443,C05,3-5 animals,2026-10-05,FO-2,7.9,under 10 min,Rate per litre,3,A,smartphone,
+R0444,C01,6+ animals,2026-10-22,FO-2,34.7,under 10 min,Payment timing,4,B;C,smartphone,Queue is fine on most days.
+R0445,C05,1-2 animals,2026-10-21,FO-2,4.6,10-20 min,Other,Strongly agree,A,smartphone,
+R0446,C09,3-5 animals,2026-10-18,FO-2,9.7,20-40 min,Rate per litre,2,,basic phone,"I come after field work, so I can only come late."
+R0447,C06,1-2 animals,2026-10-05,FO-1,5.4,10-20 min,Waiting time at the centre,Strongly disagree,,basic phone,
+R0448,C09,3-5 animals,2026-10-22,FO-3,6.5,under 10 min,Other,2,,basic phone,"Light at the centre is not working, hard to see in the evening."
+R0449,C06,1-2 animals,2026-10-21,FO-1,6.4,over 40 min,Other,4,C;D,smartphone,
+R0450,C08,6+ animals,2026-10-09,FO-1,13.7,10-20 min,Waiting time at the centre,Agree,B,smartphone,
+R0451,C04,1-2 animals,2026-10-07,FO-1,3.3,under 10 min,Rate per litre,1,,smartphone,Kabhi kabhi 40 minute lag jaata hai.
+R0452,C01,3-5 animals,2026-10-22,FO-2,12.7,under 10 min,Other,3,C,basic phone,"Line bahut lambi hai, please add one more machine."
+R0453,C01,6+ animals,2026-10-08,FO-1,24.6,under 10 min,Rate per litre,3,B;C,basic phone,Women members find it hard to wait late in the evening.
+R0454,C06,6+ animals,2026-10-20,FO-2,20.4,under 10 min,Waiting time at the centre,Disagree,,basic phone,
+R0455,C07,1-2 animals,2026-10-08,FO-2,6.6,under 10 min,Payment timing,4,C;D;E,basic phone,
+R0456,C07,3-5 animals,2026-10-24,FO-4,7.5,under 10 min,Payment timing,DK,,smartphone,
+R0457,C05,1-2 animals,2026-10-15,FO-2,3.6,under 10 min,Waiting time at the centre,5,B,smartphone,Please start collection a little earlier.
+R0458,C03,1-2 animals,2026-10-12,FO-3,4.3,10-20 min,Waiting time at the centre,5,B;C;D,smartphone,No issue with waiting.
+R0459,C04,3-5 animals,2026-10-22,FO-2,6.8,under 10 min,Other,4,C;D,basic phone,
+R0460,C07,3-5 animals,2026-10-10,FO-4,5.8,under 10 min,Payment timing,2,,basic phone,"Machine prints slowly at our centre, the operator writes by hand."
+R0461,C04,1-2 animals,2026-10-07,FO-1,6.0,under 10 min,Rate per litre,5,C;D,no phone,
+R0462,C05,3-5 animals,2026-10-05,FO-1,11.6,under 10 min,Waiting time at the centre,5,B;C,smartphone,Rate is less than what private collectors offer.
+R0463,C02,6+ animals,2026-10-10,FO-3,28.3,10-20 min,Waiting time at the centre,2,,basic phone,Payment slip print is too light to read.
+R0464,C10,1-2 animals,2026-10-06,FO-1,6.4,over 40 min,Waiting time at the centre,5,A;B;C;D,shared phone,"Machine prints slowly at our centre, the operator writes by hand."
+R0465,C08,1-2 animals,2026-10-11,FO-4,3.3,20-40 min,Waiting time at the centre,5,B,basic phone,
+R0466,C07,3-5 animals,2026-10-14,FO-1,8.0,under 10 min,Rate per litre,3,A;B,smartphone,"Mobile network is weak in our area, SMS may not reach."
+R0467,C01,1-2 animals,2026-10-15,FO-2,6.4,under 10 min,Rate per litre,3,D;E,basic phone,Payment slip print is too light to read.
+R0468,C10,3-5 animals,2026-10-14,FO-1,10.4,20-40 min,Waiting time at the centre,5,A;B;C,smartphone,
+R0469,C10,3-5 animals,2026-10-23,FO-2,7.1,under 10 min,Waiting time at the centre,5,C;D;E,shared phone,
+R0470,C03,3-5 animals,2026-10-20,FO-3,13.8,over 40 min,Payment timing,3,D;E,smartphone,
+R0471,C03,1-2 animals,2026-10-10,FO-2,4.3,over 40 min,Rate per litre,4,B;C;D,basic phone,
+R0472,C09,6+ animals,2026-10-24,FO-2,17.9,under 10 min,Waiting time at the centre,1,,basic phone,
+R0473,C07,3-5 animals,2026-10-09,FO-1,13.8,under 10 min,Waiting time at the centre,5,D;E,smartphone,
+R0474,C06,1-2 animals,2026-10-16,FO-4,5.5,10-20 min,Waiting time at the centre,5,A;B;C,smartphone,
+R0475,C01,1-2 animals,2026-10-05,FO-2,3.5,under 10 min,Other,2,,smartphone,
+R0476,C08,1-2 animals,2026-10-05,FO-1,5.4,under 10 min,Rate per litre,5,A;B;C,no phone,
+R0477,C01,3-5 animals,2026-10-19,FO-3,11.0,under 10 min,Waiting time at the centre,3,A;B,smartphone,SMS is fine but my phone is with my son during the day.
+R0478,C04,1-2 animals,2026-10-10,FO-3,5.0,I do not pour in the evening,Rate per litre,5,D;E,basic phone,
+R0479,C03,6+ animals,2026-10-17,FO-3,21.7,20-40 min,Payment timing,5,C,basic phone,Small farmers should not wait behind the big tankers.
+R0480,C07,3-5 animals,2026-10-16,FO-3,9.1,under 10 min,Rate per litre,1,,basic phone,"Light at the centre is not working, hard to see in the evening."
+R0481,C10,6+ animals,2026-10-17,FO-3,34.4,over 40 min,Payment timing,4,C,smartphone,
+R0482,C03,3-5 animals,2026-10-06,FO-2,12.5,20-40 min,Waiting time at the centre,4,B;C,no phone,
+R0483,C03,6+ animals,2026-10-05,FO-1,29.2,over 40 min,Waiting time at the centre,5,A;C,shared phone,
+R0484,C03,1-2 animals,2026-10-13,FO-3,6.4,20-40 min,Waiting time at the centre,5,A;B;C,smartphone,
+R0485,C08,3-5 animals,2026-10-23,FO-3,11.9,20-40 min,Waiting time at the centre,Disagree,,basic phone,
+R0486,C10,1-2 animals,2026-10-16,FO-3,3.4,20-40 min,Rate per litre,4,A;B,no phone,
+R0487,C08,1-2 animals,2026-10-18,FO-4,3.0,20-40 min,Waiting time at the centre,4,A;B;C,basic phone,Queue is fine on most days.
+R0488,C05,6+ animals,2026-10-18,FO-4,29.4,under 10 min,Payment timing,2,,smartphone,
+R0489,C10,6+ animals,2026-10-18,FO-2,25.2,20-40 min,Payment timing,DK,,smartphone,
+R0490,C08,1-2 animals,2026-10-20,FO-4,5.4,20-40 min,Payment timing,4,A,shared phone,
+R0491,C08,6+ animals,2026-10-11,FO-2,28.6,over 40 min,Waiting time at the centre,Agree,C,basic phone,
+R0492,C10,3-5 animals,2026-10-11,FO-4,10.6,20-40 min,Waiting time at the centre,1,,smartphone,Token system is good but the machine is slow.
+R0493,C08,6+ animals,2026-10-19,FO-1,31.3,under 10 min,Waiting time at the centre,Agree,B,no phone,
+R0494,C01,6+ animals,2026-10-13,FO-3,23.9,under 10 min,Payment timing,2,,shared phone,Women members find it hard to wait late in the evening.
+R0495,C10,3-5 animals,2026-10-05,FO-4,8.6,under 10 min,Payment timing,2,,basic phone,
+R0496,C03,3-5 animals,2026-10-21,FO-3,6.8,under 10 min,Payment timing,5,B;C;D,smartphone,
+R0497,C03,3-5 animals,2026-10-21,FO-4,14.2,under 10 min,Trust in fat reading,3,C,no phone,
+R0498,C02,3-5 animals,2026-10-12,FO-3,9.0,under 10 min,Waiting time at the centre,1,,basic phone,Evening line is very long after 6 pm.
+R0499,C01,3-5 animals,2026-10-12,FO-4,12.0,under 10 min,Rate per litre,4,A;B,basic phone,
+R0500,C07,1-2 animals,2026-10-22,FO-2,3.4,under 10 min,Other,5,D;E,no phone,
+R0501,C06,6+ animals,2026-10-18,FO-4,21.4,under 10 min,Waiting time at the centre,1,,smartphone,
+R0502,C02,6+ animals,2026-10-20,FO-3,30.1,I do not pour in the evening,Trust in fat reading,2,,smartphone,Small farmers should not wait behind the big tankers.
+R0503,C08,3-5 animals,2026-10-18,FO-2,14.0,20-40 min,Payment timing,2,,smartphone,
+R0504,C02,1-2 animals,2026-10-13,FO-3,6.1,under 10 min,Waiting time at the centre,3,A;C,basic phone,"Large cans take time, keep a separate line for big suppliers."
+R0505,C01,1-2 animals,2026-10-14,FO-3,5.4,I do not pour in the evening,Rate per litre,1,,shared phone,
+R0506,C09,3-5 animals,2026-10-05,FO-1,13.8,under 10 min,Waiting time at the centre,2,,smartphone,
+R0507,C02,1-2 animals,2026-10-23,FO-1,4.8,under 10 min,Trust in fat reading,3,B;C;D,shared phone,
+R0508,C02,1-2 animals,2026-10-23,FO-4,3.7,under 10 min,Payment timing,5,A;B;C,smartphone,
+R0509,C08,6+ animals,2026-10-21,FO-3,22.2,under 10 min,Waiting time at the centre,2,,shared phone,"Light at the centre is not working, hard to see in the evening."
+R0510,C03,6+ animals,2026-10-18,FO-2,14.3,I do not pour in the evening,Waiting time at the centre,2,,basic phone,
+R0511,C01,6+ animals,2026-10-21,FO-4,30.9,under 10 min,Other,4,A;C,basic phone,Fat reading for buffalo milk looks low these days.
+R0512,C08,1-2 animals,2026-10-08,FO-2,6.1,under 10 min,Waiting time at the centre,4,A;B;C;D,smartphone,"Evening time is the problem, morning is fine."
+R0513,C08,6+ animals,2026-10-17,FO-2,28.9,I do not pour in the evening,Payment timing,4,B,smartphone,
+R0514,C02,3-5 animals,2026-10-20,FO-4,8.1,10-20 min,Payment timing,4,B;C,basic phone,Fat reading for buffalo milk looks low these days.
+R0515,C03,3-5 animals,2026-10-08,FO-1,10.0,under 10 min,Trust in fat reading,4,C;D,basic phone,
+R0516,C08,1-2 animals,2026-10-19,FO-4,5.1,over 40 min,Waiting time at the centre,5,B;C,basic phone,
